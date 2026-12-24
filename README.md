@@ -1,12 +1,13 @@
 # Kaptur3
 
-A menu-bar app for macOS that takes screenshots and records your screen.
+A menu-bar app for macOS that records your screen, then lets you trim the video and export it as MP4 or GIF.
 
 ## Features
 
-- **Screenshots** of the full screen, a region or a window, with an editor for arrows, shapes, text, highlight, blur and crop.
-- **Screen recording** of the full screen, a region or a window, with optional microphone, system audio, webcam and click highlights.
-- **Export** recordings to MP4 or GIF.
+- **Screen recording** of the full screen, a region or a window, with optional click highlights. Recordings have no sound.
+- **Video editor** that opens when you stop recording: trim the start and end, make the video smaller and lower its frame rate.
+- **Export** to MP4 or GIF.
+- **Open older videos**: in Finder, right-click an MP4 → **Open With** → **Kaptur3**.
 
 ## Install
 
@@ -16,13 +17,8 @@ You need a Mac with Apple Silicon (M1 or later) and macOS 13 or later.
 2. Open it and drag **kaptur3** onto **Applications**.
 3. Open the app. macOS blocks it the first time, because it isn't notarized by Apple.
 4. Go to **System Settings → Privacy & Security**, find the message about kaptur3 and click **Open Anyway**.
-5. Allow **Screen Recording** when macOS asks. Microphone and camera access are only needed if you turn them on for a recording.
+5. Allow **Screen Recording** when macOS asks.
 
-## Default shortcuts
+## Shortcut
 
-| Shortcut | Action |
-|---|---|
-| ⌃⇧1 | Show the recording bar |
-| ⌃⇧3 | Capture the full screen |
-| ⌃⇧4 | Capture a region |
-| ⌃⇧5 | Capture a window |
+Press **⌃⇧1** to show the recording bar.
